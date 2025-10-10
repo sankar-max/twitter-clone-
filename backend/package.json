@@ -9,6 +9,7 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
+    "@types/cors": "^2.8.19",
     "@types/express": "^5.0.3",
     "ts-node": "^10.9.2",
     "ts-node-dev": "^2.0.0"
@@ -21,10 +22,13 @@
     "@arcjet/node": "^1.0.0-beta.12",
     "@clerk/express": "^1.7.34",
     "@t3-oss/env-core": "^0.13.8",
+    "cloudinary": "^2.7.0",
     "cors": "^2.8.5",
     "dotenv": "^17.2.2",
     "express": "^5.1.0",
+    "express-async-handler": "^1.2.0",
     "mongoose": "^8.18.2",
+    "multer": "^2.0.2",
     "zod": "^4.1.11"
   }
 }
